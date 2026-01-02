@@ -16,19 +16,19 @@ export default function ImpactTiles({ lang }: ImpactTilesProps) {
               title: "Services",
               desc: "Operational support that keeps port calls efficient, compliant, and on schedule across Indonesia.",
               href: `/${lang}/services`,
-              img: "/impact/services.jpg",
+              img: "/impact/services.png",
             },
             {
               title: "About",
               desc: "A dedicated team built around fast coordination, clear documentation, and reliable execution.",
               href: `/${lang}/about`,
-              img: "/impact/about.png",
+              img: "/impact/endy.jpeg",
             },
             {
               title: "Marine Information",
               desc: "Port insights and local guidance to help planning stay accurate before your vessel arrives.",
               href: `/${lang}/marine-information`,
-              img: "/impact/marine.jpg",
+              img: "/impact/marine.png",
             },
           ]
         : [

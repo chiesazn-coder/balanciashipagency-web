@@ -4,6 +4,8 @@ import SplitFeature from "../components/SplitFeature";
 import ImageTextCTA from "../components/ImageTextCTA";
 import TrustedByMarquee from "../components/TrustedByMarquee";
 import ImpactTiles from "../components/ImpactTiles";
+import LocationsMap from "../components/LocationsMap";
+
 
 
 export default function EnHome() {
@@ -15,6 +17,7 @@ export default function EnHome() {
       <ImageTextCTA lang="en" />
       <TrustedByMarquee lang="en" />
       <ImpactTiles lang="en" />
+      <LocationsMap lang="en" />
 
     </>
   );
